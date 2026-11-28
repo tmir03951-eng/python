@@ -13,6 +13,3 @@ def detail(**kwargs):
     print(kwargs)
 detail(name="imroz",age=20)
         
-        
-  git config --global user.email tmir03951@gmail.com
-  git config --global user.name tmir03951-eng
