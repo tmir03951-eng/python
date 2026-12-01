@@ -8,5 +8,6 @@ class Ils:
     def uniform_for_girls(self):
         print("blue shirt and the hejab")
         
-boys_uniform=Ils()
-boys_uniform.uniform_for_boys()
+ils_information=Ils()
+ils_information.uniform_for_boys()
+ils_information.games()
